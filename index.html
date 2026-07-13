@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio de Brisa Giovanca Centurión Villar — Estudiante de Ingeniería Informática en la Universidad del Norte, enfocada en UI/UX, Inteligencia Artificial y Desarrollo Web." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Brisa Centurión — Portafolio" />
+  <meta property="og:description" content="Estudiante de Ingeniería Informática. UI/UX · IA · Desarrollo Web." />
+  <meta property="og:image" content="img/brisa.jpg.jpeg" />
+  <meta property="og:type" content="website" />
+
+  <title>Brisa Centurión | Portafolio</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Google Fonts: Space Grotesk + Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-theme="dark">
+
+<div class="welcome-modal-backdrop is-open" id="welcomeBackdrop" aria-hidden="false">
+  <div class="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle" aria-describedby="welcomeText">
+    <div class="welcome-modal__icon" aria-hidden="true">
+      <i class="bi bi-stars"></i>
+    </div>
+    <h2 class="welcome-modal__title" id="welcomeTitle">¡Bienvenido/a a mi Portafolio!</h2>
+    <p class="welcome-modal__text" id="welcomeText">
+      Gracias por visitar mi sitio web. Aquí podrás conocer un poco sobre mí, mis habilidades,
+      proyectos y mi crecimiento como estudiante de Ingeniería Informática. Espero que disfrutes
+      el recorrido.
+    </p>
+    <button class="btn-primary-custom welcome-modal__button" id="welcomeCloseBtn" type="button">
+      Comenzar
+    </button>
+  </div>
+</div>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header>
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar" aria-label="Navegación principal">
+    <div class="container">
+
+      <!-- Logo / Marca -->
+      <a class="navbar-brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-name">Brisa Centurión</span>
+      </a>
+
+      <!-- Controles mobile: toggle dark mode + hamburger -->
+      <div class="d-flex align-items-center gap-3 d-lg-none">
+        <button class="btn-theme-toggle" id="themeToggleMobile" aria-label="Cambiar tema" aria-pressed="false">
+          <i class="bi bi-moon-stars" id="themeIconMobile" aria-hidden="true"></i>
+        </button>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false"
+                aria-label="Abrir menú de navegación">
+          <span class="toggler-bar"></span>
+          <span class="toggler-bar"></span>
+          <span class="toggler-bar"></span>
+        </button>
+      </div>
+
+      <!-- Links de navegación -->
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1" role="list">
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#inicio" aria-current="page">Inicio</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#habilidades">Habilidades</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#proyectos">Proyectos</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link nav-cta" href="#contacto">Contacto</a>
+          </li>
+          <!-- Dark mode toggle desktop -->
+          <li class="nav-item d-none d-lg-flex align-items-center ms-2" role="listitem">
+            <button class="btn-theme-toggle" id="themeToggleDesktop" aria-label="Cambiar tema" aria-pressed="false">
+              <i class="bi bi-moon-stars" id="themeIconDesktop" aria-hidden="true"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="inicio" class="hero-section" aria-label="Presentación principal">
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <div class="container hero-container">
+
+    <!-- Columna izquierda: texto -->
+    <div class="hero-text" data-animate>
+      <p class="hero-label" aria-label="Carrera y universidad">
+        Ingeniería Informática &nbsp;·&nbsp; Universidad del Norte
+      </p>
+
+      <h1 class="hero-name" aria-label="Nombre: Brisa Giovanca Centurión">
+        <span class="name-solid">Brisa</span>
+        <span class="name-outline">Giovanca</span>
+        <span class="name-solid">Centurión</span>
+      </h1>
+
+      <p class="hero-roles" aria-label="Áreas de especialización">
+        UI/UX Design &nbsp;·&nbsp; Inteligencia Artificial &nbsp;·&nbsp; Web Dev
+      </p>
+
+      <p class="hero-description">
+        Estudio Ingeniería Informática con foco en diseño de interfaces
+        e inteligencia artificial. Creo productos digitales donde la
+        estética y la funcionalidad son inseparables.
+      </p>
+
+      <div class="hero-actions" role="group" aria-label="Acciones principales">
+        <a href="#proyectos" class="btn-primary-custom">
+          <i class="bi bi-arrow-down" aria-hidden="true"></i>
+          Ver Proyectos
+        </a>
+        <a href="https://github.com/centurionbrisa643-prog"
+           class="btn-secondary-custom"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Ver perfil de GitHub (abre en nueva pestaña)">
+          <i class="bi bi-github" aria-hidden="true"></i>
+          GitHub
+        </a>
+      </div>
+
+      <div class="hero-socials" role="list" aria-label="Redes sociales">
+        <a href="https://github.com/centurionbrisa643-prog"
+           class="social-link"
+           target="_blank"
+           rel="noopener noreferrer"
+           role="listitem"
+           aria-label="GitHub de Brisa Centurión">
+          <i class="bi bi-github" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:centurionbrisa643@gmail.com"
+           class="social-link"
+           role="listitem"
+           aria-label="Enviar correo a Brisa Centurión">
+          <i class="bi bi-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Columna derecha: fotografía editorial -->
+    <div class="hero-photo-wrapper" aria-hidden="true">
+      <div class="hero-photo-glow"></div>
+      <img src="img/brisa.jpg.jpeg"
+           alt="Brisa Giovanca Centurión Villar"
+           class="hero-photo"
+           loading="eager"
+           width="520"
+           height="620" />
+    </div>
+
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SOBRE MÍ
+     ============================================================ -->
+<section id="sobre-mi" class="section-wrapper" aria-labelledby="sobre-mi-titulo">
+  <div class="container">
+
+    <div class="section-label" aria-hidden="true">Sobre mí</div>
+    <h2 class="section-title" id="sobre-mi-titulo">
+      Diseño lo que imagino,<br>
+      <span class="title-accent">desarrollo lo que diseño.</span>
+    </h2>
+
+    <div class="row g-5 align-items-start mt-2">
+
+      <!-- Columna texto -->
+      <div class="col-lg-7" data-animate>
+        <p class="body-text mb-4">
+          Soy estudiante de Ingeniería Informática en la Universidad del Norte,
+          en mi tercer año y quinto semestre. Mi pasión está en la intersección
+          entre el diseño de interfaces, la inteligencia artificial y el desarrollo web.
+        </p>
+        <p class="body-text mb-4">
+          Me enfoco en crear productos digitales que combinen estética precisa
+          con funcionalidad real. Creo que un buen producto no solo debe funcionar
+          bien, sino también sentirse bien.
+        </p>
+        <p class="body-text mb-5">
+          Mi objetivo profesional es trabajar en equipos donde el diseño y la
+          tecnología sean tratados con el mismo nivel de rigor y creatividad.
+        </p>
+        <a href="#contacto" class="btn-secondary-custom">
+          Trabajemos juntos
+          <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <!-- Columna stats -->
+      <div class="col-lg-5" data-animate>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number">3°</span>
+            <span class="stat-label">Año en curso</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">5°</span>
+            <span class="stat-label">Semestre</span>
+          </div>
+          <div class="stat-card stat-card--wide">
+            <span class="stat-number">UniNorte</span>
+            <span class="stat-label">Universidad del Norte · Ing. Informática</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     HABILIDADES
+     ============================================================ -->
+<section id="habilidades" class="section-wrapper section-alt" aria-labelledby="habilidades-titulo">
+  <div class="container">
+
+    <div class="section-label" aria-hidden="true">Habilidades</div>
+    <h2 class="section-title" id="habilidades-titulo">Tecnologías que manejo</h2>
+
+    <!-- Grupo: Diseño -->
+    <div class="skills-group" data-animate>
+      <p class="skills-group-label">
+        <i class="bi bi-palette" aria-hidden="true"></i> Diseño
+      </p>
+      <div class="skills-grid" role="list" aria-label="Habilidades de diseño">
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-vector-pen skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">Figma</span>
+          <span class="skill-level">Basico</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-brush skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">Canva</span>
+          <span class="skill-level">Avanzado</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-layout-text-window skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">UI/UX</span>
+          <span class="skill-level">Aprendiendo</span>
+        </article>
+      </div>
+    </div>
+
+    <!-- Grupo: Desarrollo -->
+    <div class="skills-group" data-animate>
+      <p class="skills-group-label">
+        <i class="bi bi-code-slash" aria-hidden="true"></i> Desarrollo
+      </p>
+      <div class="skills-grid" role="list" aria-label="Habilidades de desarrollo">
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-filetype-html skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">HTML5</span>
+          <span class="skill-level">Intermedio</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-filetype-css skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">CSS3</span>
+          <span class="skill-level">Intermedio</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-bootstrap skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">Bootstrap</span>
+          <span class="skill-level">Intermedio</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-filetype-js skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">JavaScript</span>
+          <span class="skill-level">Intermedio</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-filetype-py skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">Python</span>
+          <span class="skill-level">Básico</span>
+        </article>
+      </div>
+    </div>
+
+    <!-- Grupo: Herramientas -->
+    <div class="skills-group" data-animate>
+      <p class="skills-group-label">
+        <i class="bi bi-tools" aria-hidden="true"></i> Herramientas
+      </p>
+      <div class="skills-grid" role="list" aria-label="Herramientas y entornos">
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-git skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">Git</span>
+          <span class="skill-level">Intermedio</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-github skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">GitHub</span>
+          <span class="skill-level">Intermedio</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-code-square skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">VS Code</span>
+          <span class="skill-level">Avanzado</span>
+        </article>
+        <article class="skill-card" role="listitem">
+          <i class="bi bi-cpu skill-icon" aria-hidden="true"></i>
+          <span class="skill-name">IA Tools</span>
+          <span class="skill-level">Intermedio</span>
+        </article>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PROYECTOS
+     ============================================================ -->
+<section id="proyectos" class="section-wrapper" aria-labelledby="proyectos-titulo">
+  <div class="container">
+
+    <div class="section-label" aria-hidden="true">Proyectos</div>
+    <h2 class="section-title" id="proyectos-titulo">Lo que construyo</h2>
+
+    <!-- ── Calculadora Básica: Proyecto principal ── -->
+    <article class="case-study" data-animate aria-label="Proyecto principal: Calculadora Básica">
+
+      <div class="case-study__watermark" aria-hidden="true">01</div>
+
+      <div class="row g-0 align-items-center">
+
+        <!-- Info -->
+        <div class="col-lg-6 case-study__content">
+          <p class="case-study__meta">
+            <span class="case-study__tag">Proyecto Destacado</span>
+            <span class="case-study__year">2026</span>
+          </p>
+
+          <h3 class="case-study__title">Calculadora<br>Básica</h3>
+          <p class="case-study__subtitle">
+            Aplicación web de operaciones matemáticas con<br>
+            HTML5, Bootstrap 5 y JavaScript Vanilla
+          </p>
+
+          <div class="case-study__divider" aria-hidden="true"></div>
+
+          <p class="case-study__problem">
+            Aplicación web desarrollada para realizar operaciones matemáticas
+            básicas — suma, resta, multiplicación y división —, implementando
+            manipulación del DOM, validación de datos y una interfaz completamente
+            responsive.
+          </p>
+
+          <!-- Características -->
+          <div class="case-study__features" role="list" aria-label="Características del proyecto">
+            <span class="cs-feature" role="listitem">
+              <i class="bi bi-check-circle-fill" aria-hidden="true"></i> Suma &amp; Resta
+            </span>
+            <span class="cs-feature" role="listitem">
+              <i class="bi bi-check-circle-fill" aria-hidden="true"></i> Multiplicación
+            </span>
+            <span class="cs-feature" role="listitem">
+              <i class="bi bi-check-circle-fill" aria-hidden="true"></i> División
+            </span>
+            <span class="cs-feature" role="listitem">
+              <i class="bi bi-check-circle-fill" aria-hidden="true"></i> Validación de campos
+            </span>
+            <span class="cs-feature" role="listitem">
+              <i class="bi bi-check-circle-fill" aria-hidden="true"></i> Diseño Responsive
+            </span>
+          </div>
+
+          <div class="case-study__stack" role="list" aria-label="Tecnologías utilizadas">
+            <span class="tech-pill" role="listitem">HTML5</span>
+            <span class="tech-pill" role="listitem">Bootstrap 5</span>
+            <span class="tech-pill" role="listitem">JavaScript</span>
+          </div>
+
+          <div class="case-study__actions" role="group" aria-label="Acciones del proyecto Calculadora">
+            <a href="https://centurionbrisa643-prog.github.io/calculadora-HTML/"
+               class="btn-primary-custom btn-sm-custom"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Ver la Calculadora en GitHub Pages (abre en nueva pestaña)">
+              <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              Ver proyecto
+            </a>
+            <a href="https://github.com/centurionbrisa643-prog/calculadora-HTML"
+               class="btn-secondary-custom btn-sm-custom"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Ver código de la Calculadora en GitHub (abre en nueva pestaña)">
+              <i class="bi bi-github" aria-hidden="true"></i>
+              Ver código
+            </a>
+          </div>
+        </div>
+
+        <!-- Captura del proyecto Calculadora -->
+        <div class="col-lg-6 case-study__visual">
+          <div class="mockup-wrapper">
+            <div class="mockup-glow"></div>
+            <div class="calc-screenshot-wrapper">
+              <img src="img/calc.jpg.jpeg"
+                   alt="Captura de pantalla de la Calculadora Básica"
+                   class="calc-screenshot"
+                   loading="lazy"
+                   width="520"
+                   height="400" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- ── Grid de proyectos ── -->
+    <div class="projects-grid" data-animate>
+      <h3 class="secondary-projects__heading">Más proyectos</h3>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Montañas -->
+        <div class="col-sm-6 col-lg-4">
+          <article class="project-card" aria-label="Proyecto: Montañas">
+            <div class="project-card__img-wrapper">
+              <img src="img/montanas.jpg.jpeg"
+                   alt="Captura del proyecto Montañas"
+                   loading="lazy"
+                   onerror="this.style.display='none';this.parentElement.querySelector('.project-card__img-placeholder').style.display='flex';" />
+              <div class="project-card__img-placeholder" style="display:none;">
+                <i class="bi bi-image-alt"></i>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h4 class="project-card__title">Montañas</h4>
+              <p class="project-card__description">
+                Página web desarrollada con HTML y CSS que presenta información
+                sobre montañas utilizando una estructura organizada, diseño
+                responsive, imágenes y estilos personalizados.
+              </p>
+              <div class="project-card__features" aria-label="Características">
+                <span class="feature-tag">
+                  <i class="bi bi-check-circle" aria-hidden="true"></i> Diseño responsive
+                </span>
+                <span class="feature-tag">
+                  <i class="bi bi-check-circle" aria-hidden="true"></i> Maquetación HTML5
+                </span>
+                <span class="feature-tag">
+                  <i class="bi bi-check-circle" aria-hidden="true"></i> Estilos CSS3
+                </span>
+                <span class="feature-tag">
+                  <i class="bi bi-check-circle" aria-hidden="true"></i> Uso de imágenes
+                </span>
+              </div>
+              <div class="project-card__stack" role="list" aria-label="Tecnologías">
+                <span class="tech-pill tech-pill--sm" role="listitem">HTML5</span>
+                <span class="tech-pill tech-pill--sm" role="listitem">CSS3</span>
+              </div>
+              <div class="project-card__actions" role="group" aria-label="Acciones del proyecto Montañas">
+                <a href="https://centurionbrisa643-prog.github.io/Monta-as/"
+                   class="btn-primary-custom btn-sm-custom"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Ver el proyecto Montañas (abre en nueva pestaña)">
+                  <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                  Ver proyecto
+                </a>
+                <a href="https://github.com/centurionbrisa643-prog/Monta-as"
+                   class="btn-secondary-custom btn-sm-custom"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Ver código de Montañas en GitHub (abre en nueva pestaña)">
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  Ver código
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tienda Bootstrap -->
+        <div class="col-sm-6 col-lg-4">
+          <article class="project-card" aria-label="Proyecto: Tienda Bootstrap">
+            <div class="project-card__img-wrapper">
+              <img src="img/tienda.jpg.jpeg.jpeg"
+                   alt="Captura del proyecto Tienda Bootstrap"
+                   loading="lazy"
+                   onerror="this.style.display='none';this.parentElement.querySelector('.project-card__img-placeholder').style.display='flex';" />
+              <div class="project-card__img-placeholder" style="display:none;">
+                <i class="bi bi-shop"></i>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h4 class="project-card__title">Tienda Bootstrap</h4>
+              <p class="project-card__description">
+                Aplicación web responsive que presenta una tienda virtual con
+                tarjetas de productos, imágenes, precios y página de detalle
+                para cada producto. Diseño adaptable con Bootstrap 4.
+              </p>
+              <div class="project-card__features" aria-label="Características">
+                <span class="feature-tag">
+                  <i class="bi bi-check-circle" aria-hidden="true"></i> Diseño Responsive
+                </span>
+                <span class="feature-tag">
+                  <i class="bi bi-check-circle" aria-hidden="true"></i> Tarjetas de Productos
+                </span>
+                <span class="feature-tag">
+                  <i class="bi bi-check-circle" aria-hidden="true"></i> Página de Detalle
+                </span>
+                <span class="feature-tag">
+                  <i class="bi bi-check-circle" aria-hidden="true"></i> Navegación entre páginas
+                </span>
+              </div>
+              <div class="project-card__stack" role="list" aria-label="Tecnologías">
+                <span class="tech-pill tech-pill--sm" role="listitem">HTML5</span>
+                <span class="tech-pill tech-pill--sm" role="listitem">CSS3</span>
+                <span class="tech-pill tech-pill--sm" role="listitem">Bootstrap 4</span>
+              </div>
+              <div class="project-card__actions" role="group" aria-label="Acciones del proyecto Tienda Bootstrap">
+                <a href="https://centurionbrisa643-prog.github.io/Tienda-Bootstrap/"
+                   class="btn-primary-custom btn-sm-custom"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Ver el proyecto Tienda Bootstrap (abre en nueva pestaña)">
+                  <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                  Ver proyecto
+                </a>
+                <a href="https://github.com/centurionbrisa643-prog/Tienda-Bootstrap"
+                   class="btn-secondary-custom btn-sm-custom"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Ver código de Tienda Bootstrap en GitHub (abre en nueva pestaña)">
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  Ver código
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Próximamente -->
+        <div class="col-sm-6 col-lg-4">
+          <article class="project-card project-card--soon" aria-label="Próximo proyecto">
+            <div class="project-card__soon-body">
+              <div class="soon-icon-wrap" aria-hidden="true">
+                <i class="bi bi-rocket-takeoff"></i>
+              </div>
+              <h4 class="soon-title">Próximamente</h4>
+              <p class="soon-description">
+                Explorando nuevas tecnologías y construyendo soluciones
+                creativas. Volvé pronto para ver qué viene.
+              </p>
+              <div class="soon-badges" aria-hidden="true">
+                <span class="soon-badge">2026</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACTO
+     ============================================================ -->
+<section id="contacto" class="section-wrapper section-alt" aria-labelledby="contacto-titulo">
+  <div class="container">
+
+    <div class="section-label" aria-hidden="true">Contacto</div>
+    <h2 class="section-title" id="contacto-titulo">Trabajemos juntos</h2>
+    <p class="section-subtitle">
+      ¿Tenés una idea o proyecto? Estoy disponible para colaboraciones y
+      oportunidades profesionales.
+    </p>
+
+    <div class="row justify-content-center mt-5">
+      <div class="col-lg-8" data-animate>
+
+        <form id="contactForm" class="contact-form" novalidate aria-label="Formulario de contacto">
+
+          <div class="row g-4">
+
+            <!-- Nombre -->
+            <div class="col-md-6">
+              <div class="form-group-custom">
+                <label for="contactName" class="form-label-custom">
+                  <i class="bi bi-person" aria-hidden="true"></i>
+                  Nombre completo
+                </label>
+                <input type="text"
+                       class="form-input-custom"
+                       id="contactName"
+                       name="name"
+                       placeholder="Tu nombre"
+                       autocomplete="name"
+                       aria-required="true"
+                       aria-describedby="nameError" />
+                <p class="form-error" id="nameError" role="alert" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6">
+              <div class="form-group-custom">
+                <label for="contactEmail" class="form-label-custom">
+                  <i class="bi bi-envelope" aria-hidden="true"></i>
+                  Correo electrónico
+                </label>
+                <input type="email"
+                       class="form-input-custom"
+                       id="contactEmail"
+                       name="email"
+                       placeholder="tu@correo.com"
+                       autocomplete="email"
+                       aria-required="true"
+                       aria-describedby="emailError" />
+                <p class="form-error" id="emailError" role="alert" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Mensaje -->
+            <div class="col-12">
+              <div class="form-group-custom">
+                <label for="contactMessage" class="form-label-custom">
+                  <i class="bi bi-chat-text" aria-hidden="true"></i>
+                  Mensaje
+                </label>
+                <textarea class="form-input-custom form-textarea-custom"
+                          id="contactMessage"
+                          name="message"
+                          rows="5"
+                          placeholder="Contame sobre tu proyecto o consulta..."
+                          aria-required="true"
+                          aria-describedby="messageError"></textarea>
+                <p class="form-error" id="messageError" role="alert" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <div class="col-12 d-flex align-items-center justify-content-between flex-wrap gap-3">
+              <p class="form-note">
+                <i class="bi bi-asterisk" aria-hidden="true"></i>
+                Todos los campos son obligatorios
+              </p>
+              <button type="submit" class="btn-primary-custom btn-submit" aria-label="Enviar mensaje">
+                Enviar mensaje
+                <i class="bi bi-send ms-2" aria-hidden="true"></i>
+              </button>
+            </div>
+
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer" role="contentinfo" aria-label="Pie de página">
+  <div class="container">
+
+    <div class="row g-5 footer-grid">
+
+      <!-- Columna identidad -->
+      <div class="col-lg-4">
+        <a href="#inicio" class="footer-brand" aria-label="Volver al inicio">
+          <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+          <span class="brand-name">Brisa Centurión</span>
+        </a>
+        <p class="footer-bio">
+          Ingeniería Informática · Universidad del Norte.<br>
+          UI/UX · Inteligencia Artificial · Desarrollo Web.
+        </p>
+        <p class="footer-datetime" id="footerDatetime" aria-label="Fecha y hora actual"></p>
+      </div>
+
+      <!-- Columna navegación -->
+      <div class="col-sm-6 col-lg-4">
+        <h3 class="footer-col-title">Navegación</h3>
+        <nav aria-label="Navegación del footer">
+          <ul class="footer-nav-list" role="list">
+            <li role="listitem"><a href="#inicio" class="footer-link">Inicio</a></li>
+            <li role="listitem"><a href="#sobre-mi" class="footer-link">Sobre mí</a></li>
+            <li role="listitem"><a href="#habilidades" class="footer-link">Habilidades</a></li>
+            <li role="listitem"><a href="#proyectos" class="footer-link">Proyectos</a></li>
+            <li role="listitem"><a href="#contacto" class="footer-link">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Columna contacto/redes -->
+      <div class="col-sm-6 col-lg-4">
+        <h3 class="footer-col-title">Contacto</h3>
+        <ul class="footer-nav-list" role="list">
+          <li role="listitem">
+            <a href="mailto:centurionbrisa643@gmail.com" class="footer-link">
+              <i class="bi bi-envelope me-2" aria-hidden="true"></i>
+              centurionbrisa643@gmail.com
+            </a>
+          </li>
+          <li role="listitem">
+            <a href="https://github.com/centurionbrisa643-prog"
+               class="footer-link"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub (abre en nueva pestaña)">
+              <i class="bi bi-github me-2" aria-hidden="true"></i>
+              GitHub
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Línea divisoria -->
+    <div class="footer-divider" role="separator" aria-hidden="true"></div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        &copy; <span id="footerYear"></span> Brisa Giovanca Centurión Villar.
+        Todos los derechos reservados.
+      </p>
+      <p class="footer-made">
+        Hecho con
+        <i class="bi bi-heart-fill text-accent ms-1 me-1" aria-hidden="true"></i>
+        HTML · CSS · Bootstrap · JavaScript
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ============================================================
+     TOAST — Confirmación de formulario
+     ============================================================ -->
+<div class="toast-custom" id="toastCustom" role="status" aria-live="polite" aria-atomic="true">
+  <i class="bi bi-check-circle-fill toast-icon" aria-hidden="true"></i>
+  <div class="toast-body">
+    <strong>Mensaje enviado</strong>
+    <span>Brisa te responderá pronto.</span>
+  </div>
+  <button class="toast-close" id="toastClose" aria-label="Cerrar notificación">
+    <i class="bi bi-x" aria-hidden="true"></i>
+  </button>
+</div>
+
+<!-- ============================================================
+     BACK TO TOP
+     ============================================================ -->
+<button class="back-to-top" id="backToTop" aria-label="Volver al inicio de la página">
+  <i class="bi bi-chevron-up" aria-hidden="true"></i>
+</button>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
